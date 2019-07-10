@@ -1,1 +1,4 @@
-React Developers Tools
+## Chrome Extensions
+* ColorZilla
+* Page Ruler
+* React Developers Tools
