@@ -4,6 +4,7 @@
 * Debugger for Chrome
 * Vscode-icons
 * Auto Close Tag
+* PowerShell
 
 
 ## Themes
