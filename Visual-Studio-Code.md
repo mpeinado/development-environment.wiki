@@ -3,7 +3,7 @@
 * Live Server
 * Debugger for Chrome
 * Vscode-icons
-* Auto Close Tag
+* EditorConfig for VS Code
 * PowerShell
 
 
