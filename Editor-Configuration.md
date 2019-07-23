@@ -2,8 +2,11 @@ EditorConfig helps maintain consistent coding styles for multiple developers wor
 
 https://editorconfig.org/
 
-# top-most EditorConfig file
-root = true
+
+## .editorconfig
+
+`# top-most EditorConfig file`
+`root = true`
 
 `# Every file`
 `[*]`
